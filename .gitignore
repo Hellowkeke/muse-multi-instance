@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+
+# Runtime user data & cloned apps (contains proxy credentials & account sessions)
+data/
+instances/
+
+# Third-party downloaded binaries (auto-downloaded at runtime)
+vendor/
+
+# OS & Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

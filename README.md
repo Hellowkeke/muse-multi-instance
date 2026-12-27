@@ -1,5 +1,9 @@
 # MUSE Multi-Instance Manager (Windows & macOS)
 
+<p align="center">
+  <img src="assets/social-preview.png" alt="MUSE Multi-Instance Manager Banner" width="100%" />
+</p>
+
 > **English** | **[中文说明](#中文说明)**
 >
 > A cross-platform desktop multi-instance & per-instance proxy IP isolation manager for **MUSE** on **Windows** and **macOS (Apple Silicon / Intel)**.
